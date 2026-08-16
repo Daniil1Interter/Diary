@@ -16,6 +16,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
@@ -372,7 +373,7 @@ private fun CircleAction(
         }
         Text(
             text = label,
-            modifier = Modifier.padding(bottom = labelOffset),
+            modifier = Modifier.offset(y = labelOffset),
             color = Color(0xFF71767B),
             fontSize = labelSize,
             lineHeight = labelSize,
